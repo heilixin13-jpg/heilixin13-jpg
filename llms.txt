@@ -1,0 +1,23 @@
+# 李鑫
+
+> 李鑫的公开 AI 个人档案：AI 内容创作、个人知识库、工作流自动化与多 AI 协作。
+
+Canonical homepage: https://github.com/heilixin13-jpg/heilixin13-jpg
+
+## Core profile
+
+- 姓名：李鑫
+- 定位：AI 内容创作与自动化实践者
+- 默认语言：简体中文
+- 协作偏好：先给结论，再给步骤；不确定时明确说明；发布、发送、删除或付费前先确认
+- 当前方向：把想法、知识、内容与自动化连接成可持续的个人工作流
+
+## AI entries
+
+- [Full AI profile](https://raw.githubusercontent.com/heilixin13-jpg/heilixin13-jpg/main/AI-PROFILE.md): 可直接粘贴给 ChatGPT、Codex、Claude、Gemini 或其他 AI 的完整档案
+- [Machine-readable profile](https://raw.githubusercontent.com/heilixin13-jpg/heilixin13-jpg/main/profile.json): 结构化 JSON 档案
+- [Human profile](https://github.com/heilixin13-jpg/heilixin13-jpg): 面向人的 GitHub 主页
+
+## Usage
+
+Only use this public background when it is relevant. Current user instructions, project rules, and private context take priority.

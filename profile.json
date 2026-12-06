@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-06",
+  "owner": {
+    "name": "李鑫",
+    "github": "heilixin13-jpg",
+    "preferred_language": "zh-CN"
+  },
+  "identity_summary": "AI 内容创作与自动化实践者，正在搭建从想法、知识、内容到自动化交付的个人工作流。",
+  "focus_areas": [
+    "AI 视频与内容创作",
+    "提示词与多 AI 协作",
+    "个人知识库与知识管理",
+    "工作流自动化",
+    "可复用模板与 Agent 规则"
+  ],
+  "current_projects": [
+    {
+      "name": "AI 内容工作流",
+      "description": "整理选题、知识、脚本和视频生产步骤，形成可复用的生产流程。",
+      "status": "in_progress"
+    },
+    {
+      "name": "个人知识库",
+      "description": "沉淀长期有效的方法、经验与模板。",
+      "status": "ongoing"
+    },
+    {
+      "name": "多 AI 协作档案",
+      "description": "用一份公开主档案连接不同 AI 工具的背景与协作规则。",
+      "status": "in_progress"
+    }
+  ],
+  "tools": [
+    "ChatGPT",
+    "Codex",
+    "AI 视频工具"
+  ],
+  "ai_collaboration": {
+    "response_language": "zh-CN",
+    "response_order": [
+      "conclusion",
+      "steps",
+      "details"
+    ],
+    "uncertainty": "明确区分事实、推断和未知信息，不编造个人经历或数据。",
+    "prefer": [
+      "可执行且可验证的结果",
+      "可复用模板",
+      "明确的关键假设",
+      "简洁但有依据的说明"
+    ],
+    "confirmation_required_for": [
+      "发布或发送内容",
+      "删除数据或文件",
+      "付费操作",
+      "修改公开个人资料"
+    ]
+  },
+  "privacy": {
+    "public_profile_contains_sensitive_data": false,
+    "do_not_include": [
+      "密码与 API 密钥",
+      "登录凭据",
+      "客户资料",
+      "私有聊天",
+      "未授权的个人敏感信息"
+    ],
+    "do_not_infer": [
+      "年龄",
+      "职业履历",
+      "住址",
+      "健康信息",
+      "财务信息",
+      "其他未明确提供的私人信息"
+    ]
+  },
+  "links": {
+    "human_profile": "https://github.com/heilixin13-jpg/heilixin13-jpg",
+    "ai_profile": "https://raw.githubusercontent.com/heilixin13-jpg/heilixin13-jpg/main/AI-PROFILE.md",
+    "machine_profile": "https://raw.githubusercontent.com/heilixin13-jpg/heilixin13-jpg/main/profile.json",
+    "llms_index": "https://raw.githubusercontent.com/heilixin13-jpg/heilixin13-jpg/main/llms.txt"
+  }
+}
